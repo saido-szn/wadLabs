@@ -26,7 +26,7 @@ php/
     <tr>
       <td><b>Information</b></td>
       <td width="50%" rowspan="4">
-        <img alt="Photo" src="assets/images/My_Photo.jpg" />
+        <img alt="Photo" src="assets/My_Photo.jpg" width="100%" />
       </td>
     </tr>
     <tr>
@@ -34,7 +34,7 @@ php/
         <ul>
           <li>SAID</li>
           <li>221412</li>
-          <li>AHMED.SAID@STRATHMORE.EDUL</li>
+          <li>AHMED.SAID@STRATHMORE.EDU</li>
         </ul>
       </td>
     </tr>
