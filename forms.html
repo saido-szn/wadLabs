@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Forms 101</title>
+</head>
+
+<body>
+    <section id="simple-form">
+        <h2>Simple Form</h2>
+        <!-- the form element-->
+        <form method="post" action="process.php" enctype="multipart/form-data" id="simple-form" name="simple-form"
+            class="forms">
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" name="username" id="username">
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" name="password" id="password">
+                </div>
+                <div class="form-group">
+                    <input type="submit" name="Login" value="Login">
+                    <input type="reset" name="Reset" value="Clear">
+                </div>
+        </form>
+    </section>
+    <section id="Chicken-recipe-form">
+        <h2>Chicken Recipe Form</h2>
+        <form method="post" action="process.php" enctype="multipart/form-data" id="chicken-recipe-form"
+            name="chicken-recipe-form" class="forms">
+            <div class="form-group">
+                <label for="recipe-Title">Recipe Title</label>
+                <input type="text" name="recipe-title" required>
+            </div>
+            <div class="form-group">
+                <label for="dry-ingredients">Dry Ingredients:</label>
+                <input name="dry-ingredients" type="checkbox" value="salt" required>Salt
+                <input type="checkbox" name="dry-ingredients" value="cayenne">Cayenne
+                <input type="checkbox" name="dry-ingredients" value="paprika">Paprika
+                <input type="checkbox" name="dry-ingredients" value="garlic-powder">Garlic Powder
+                <input type="checkbox" name="dry-ingredients" value="onion-powder">Onion Powder
+                <input type="checkbox" name="dry-ingredients" value="black-pepper">Black Pepper
+                <input type="checkbox" name="dry-ingredients" value="oregano">Oregano
+                <input type="checkbox" name="dry-ingredients" value="thyme">Thyme
+                <input type="checkbox" name="dry-ingredients" value="rosemary">Rosemary
+                <input type="checkbox" name="dry-ingredients" value="cumin">Cumin
+                <input type="checkbox" name="dry-ingredients" value="coriander">Coriander
+                <input type="checkbox" name="dry-ingredients" value="turmeric">Turmeric
+                <input type="checkbox" name="dry-ingredients" value="nutmeg">Nutmeg
+                <input type="checkbox" name="dry-ingredients" value="cloves">Cloves
+                <input type="checkbox" name="dry-ingredients" value="cardamom">Cardamom
+                <input type="checkbox" name="dry-ingredients" value="cinnamon">Cinnamon
+                <input type="checkbox" name="dry-ingredients" value="bay-leaf">Bay Leaf
+                <input type="checkbox" name="dry-ingredients" value="allspice">Allspice
+                <input type="checkbox" name="dry-ingredients" value="ginger">Ginger
+                <input type="checkbox" name="dry-ingredients" value="mustard-powder">Mustard Powder
+                <input type="checkbox" name="dry-ingredients" value="fennel">Fennel
+                <input type="checkbox" name="dry-ingredients" value="cloves">Cloves
+                <input type="checkbox" name="dry-ingredients" value="curry-powder">Curry Powder
+                <input type="checkbox" name="dry-ingredients" value="saffron">Saffron
+                </input>
+            </div>
+            <div class="form-group">
+                <label for="grilled">Grilled Method</label>
+                <input type="radio" name="grilled" value="0" required>Grilled-No
+                <input type="radio" name="grilled" value="1">Grilled-Yes
+            </div>
+            <div class="form-group">
+                <label for="steps">Cooking Steps</label>
+                <textarea name="steps" id="steps" required></textarea>
+            </div>
+                <div class="form-group">
+                    <input type="submit" name="submit" value="Submit">
+                    <input type="reset" name="Reset" value="Clear">
+                </div>
+    </section>
+</body>
+
+</html>
