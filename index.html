@@ -17,6 +17,33 @@
    <title>GTA VI</title>
    <!-- Other elements that go here -->
    <!-- style, scripts,favicon -->
+    <style>
+      /* an element selector */
+      /* we are selecting all headings 1 on this page*/
+      /* <h1> h1, <div> div,main ,p,footer*/
+      /* embedded style sheet */
+         h1{
+            /* a declaration block */
+            color: blue;
+            font-size: 48px;
+         }
+         /* class selector */
+         /* Class can have many  */
+         /* we are selecting all elements with the class name "Section-heading" */
+         /* . is used to select class */
+         /*one of many elements*/
+         .Section-heading{
+            /* class selector */
+            color: seagreen;
+         }
+         /* an id selector(starts with an #) */
+         /*only one element*/
+         #about{
+            background-color: aliceblue;
+         }
+    </style>
+    <!-- an external css file-->
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 <!-- 6.  the body (content goes here)-->
@@ -25,10 +52,10 @@
    <!-- Add header semantic tag -->
    <!-- Add main heading -->
    <!-- Make "Rockstar Games" bold -->
-   <header>
+   <header style="background-color: lightcoral;">
+
       <!--h1,h2,h3,h4,h5,h6-->
-      <h1>
-         Grand Theft Auto VI</h1>
+      <h1 name="title">Grand Theft Auto VI</h1>
       <p><!-- paragraph text-->
          The next generation open-world crime game by
          <b>Rockstar Games.</b>
@@ -68,14 +95,14 @@
    <!-- Add main semantic tag -->
    <main>
       <section id="about" name="about">
-         <h2>About the Game</h2>
+         <h2 class="Section-heading">About the Game</h2>
          <p>
             <b>GTA 6</b> is expected to take players back to <i>Vice City</i> with a massive open world, new characters, and improved gameplay
             mechanics.
          </p>
       </section>
       <section id ="features">
-         <h2>Expected Features</h2>
+         <h2 class="Section-heading">Expected Features</h2>
 
          <h4>Gameplay Features</h4>
          <ul><!-- unordered list -->
@@ -93,8 +120,8 @@
          </ol>
       </section>
 
-      <section id="Characters">
-         <h2>Main Characters</h2>
+      <section id="characters">
+         <h2 class="Section-heading">Main Characters</h2>
          <article>
             <h5>Lucia</h5>
             <p>
@@ -111,8 +138,8 @@
          </article>
       </section>
 
-      <section id="Logo">
-      <h2>Game Logo</h2>
+      <section id="logo">
+      <h2 class="Section-heading">Game Logo</h2>
       <img src="https://www.rockstargames.com/VI/_next/image?url=%2FVI%2F_next%2Fstatic%2Fmedia%2FJason_and_Lucia_01_With_Logos_landscape.8596f77a.jpg&w=3840&q=75" 
       alt="GTA 6 Logo" width="25%">
    </main>
