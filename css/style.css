@@ -2,3 +2,21 @@
 #features{
     background-color: beige;
 }
+body,header,h1,section{
+    border-style: dotted;
+    border-color: turquoise;
+    border-width: 2px;
+}
+h1{
+    /* long hand */
+    padding-top: 20px;
+    padding-bottom: 10px;   
+    padding-left: 10px;
+    padding-right: 10px;
+    /* short hand */
+    padding: 10px;
+    /* TRouBLe*/
+    padding: 10px 20px 30px 40px;
+    /* This applies to all margins */
+    margin: 5px;
+}
