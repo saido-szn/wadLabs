@@ -115,7 +115,6 @@ header h1{
 }
 /* 
 Direct child selector (only elements that are direct children of another element)*/
-
 header b{
     color: var(--col-sunset);
     letter-spacing: 2px;
