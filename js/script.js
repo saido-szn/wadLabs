@@ -17,6 +17,7 @@ if(true){
     var day="Sabado";
     const year=2080;
 }
+
 console.log(time); // This will cause an error because 'time' is declared with 'let' and is block-scoped to the if statement.
 console.log(day); // This will log "Sabado" because 'day' is declared with 'var' and is function-scoped, making it accessible outside the if statement.
 console.log(year); // This will cause an error because 'year' is declared with 'const' and is block-scoped to the if statement.
