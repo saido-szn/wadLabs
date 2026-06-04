@@ -7,7 +7,7 @@
 //var course="BCOM"; ca
 //const university="Riara";
 
-//Reassigning a variable
+//Reassigning a Variable
 //age=22; // This is valid because 'age' is declared with 'let' and can be reassigned.
 ///course="BCOM"; // This is valid because 'course' is declared with 'var' and can be reassigned.
 //university="Riara"; causes an error because 'university' is declared with 'const' and cannot be reassigned.
