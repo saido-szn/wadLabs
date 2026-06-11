@@ -57,3 +57,97 @@ console.log(add(4,2));
 //Arrow Function
 const multiply= (x,y) => x*y;
 console.log(multiply(4,2));
+
+/* Javascript arrays (related)*/
+const scores=[45,56,67,67,78];
+
+//Accessing array elements (array_name[index])
+//78
+console.log(scores[4]);
+//56
+console.log(scores[1]);
+//67
+console.log(scores[2]);
+//67
+console.log(scores[3]);
+//45
+console.log(scores[0]);
+
+let student_names =["omondi","wafula","kiprotich","nyambane","toipan"];
+//Print out Kiprotich on the console window
+console.log(student_names[2]);
+
+let governors= [
+    [47,"Johnson Sakaja"],
+    [1,"Abdulswammad Sherrif"],
+    [21,"Irungu Kang'ata"]
+];
+
+//The governor of county number 1 is Abdulswammad sherrif
+console.log("The governor of county number ",governors[1][0],"is",governors[1][1]);
+
+//map (perform an operation on each element)
+let doubled =scores.map(x=>x*2);//multiply each score by 2
+console.log(doubled);
+
+//Properties
+//The class has j Students 
+console.log("The class has ", student_names.length, "students");
+//Kenya has b governors
+console.log("Kenya has",governors.length,"Governors");
+
+//for in
+for(let index in scores){
+    console.log(scores[index]);
+}
+//for of
+for(let score of scores){
+    console.log(score)
+}
+//for each
+scores.forEach(function(score){
+    console.log("Score: ",score);
+});
+
+const student={
+    name: "Alice",
+    age: 20,
+    passed: true,
+    grade: 'A',
+    "admission number": 221412,
+    course: "BBIT",
+    group: "2A",
+    attendance: function(){
+        this.attendance +=1;
+    }
+};
+
+//Accessing items
+//Student Name
+console.log("My name is ", student.name,"From ",student["admission number"]," university");
+
+//a method in the object
+student.addAttendance();//add attendance by 1
+console.log(student.attendance);
+
+//array of objects
+let bbit_2b_students= [
+    {adm: 223251,name: "Blessing"},
+    {adm: 192977,name: "Ryan"},
+    {adm: 222024,name: "Ambrose"},
+    {adm: 220941,name: "Neema"},
+];
+
+//Print out the names of all students of bbit 2b using a loop
+bbit_2b_students.forEach(function(student){
+    console.log(student.name);
+});
+//@TODO :Show looping objects using for in and for of loops
+//Getting keys for objects as an array
+console.log(student.keys().toArray());
+
+//Getting values for objects as an array
+console.log(student.values().toArray());
+
+//Getting entries for objects as an array
+console.log(student.entries().toArray());
