@@ -127,8 +127,8 @@ const student={
 console.log("My name is ", student.name,"From ",student["admission number"]," university");
 
 //a method in the object
-student.addAttendance();//add attendance by 1
-console.log(student.attendance);
+//student.addAttendance();//add attendance by 1
+//console.log(student.attendance);
 
 //array of objects
 let bbit_2b_students= [
@@ -148,3 +148,25 @@ console.log(Object.keys(student)); // This will return an array of the keys in t
 console.log(Object.values(student)); // This will return an array of the values in the student object
 console.log(Object.entries(student)); // This will return an array of key-value pairs in the student object
 
+/*DOM - Document Object Model*/
+console.log(document); // This will log the entire HTML document object to the console
+
+//Elements on our page(variables)
+const heading = document.querySelector("#mainheading");
+console.log(heading);
+const previewImage = document.querySelector("img");
+console.log(previewImage);
+const aboutSection = document.getElementById('about');
+console.log(aboutSection);
+//Returns All the sections
+const allSections = document.querySelectorAll('section');
+console.log(allSections);
+const allNavLinks = document.querySelectorAll("nav a");
+console.log(allNavLinks);
+
+//getting an element
+let aboutParagraph = document.querySelector("#about p");
+
+//Change its text
+aboutParagraph.textContent = "Text Changed";
+aboutParagraph.style.color ="red";
