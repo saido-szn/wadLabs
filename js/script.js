@@ -1,4 +1,4 @@
-//et age=20;
+//let age=20;
 //var course="BBIT";
 //const university="Strathmore";
 
@@ -144,10 +144,7 @@ bbit_2b_students.forEach(function(student){
 });
 //@TODO :Show looping objects using for in and for of loops
 //Getting keys for objects as an array
-console.log(student.keys().toArray());
+console.log(Object.keys(student)); // This will return an array of the keys in the student object
+console.log(Object.values(student)); // This will return an array of the values in the student object
+console.log(Object.entries(student)); // This will return an array of key-value pairs in the student object
 
-//Getting values for objects as an array
-console.log(student.values().toArray());
-
-//Getting entries for objects as an array
-console.log(student.entries().toArray());
