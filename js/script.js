@@ -215,3 +215,69 @@ document.querySelector("#nameInput").addEventListener("input",function(event){
 
     document.querySelector("#nameOutput").textContent="Hello"+ " "+ document.querySelector("#nameInput").value + "!";
 });
+
+//Case 4- Character counter
+let gtaCommentTextArea = document.querySelector("#commentInput");
+let charCountParagraph = document.querySelector("#charCount");
+
+//gtaCommentTextArea.addEventListener("Input",doSomething(event){});
+//gtaCommentTextArea.addEventListener("Input",function(e){});
+gtaCommentTextArea.addEventListener("input",function(e){
+    //Code goes here (The execution when event happens)
+    //console.log("typing...");
+
+    //count number of characters
+    let numberOfChars = gtaCommentTextArea.value.length;
+    //console.log("Number of Characters: ",numberOfChars);
+
+    //prevent user from typing past 60 characters
+    if(numberOfChars>=60){
+        //prevent default behaviour of event
+        e.preventDefault();
+        gtaCommentTextArea.readOnly = true;
+    }else{
+     //update the paragraph
+    charCountParagraph.textContent = "Characters: "+numberOfChars;
+    }
+
+    //number of words
+});
+
+//case 5-keyboard events
+//the event listener
+let keyOutputParagraph = document.querySelector("#keyOutput");
+document.addEventListener("keydown",function(event){
+    //updating the paragraph
+    keyOutputParagraph.textContent = "You pressed: "+ event.key;
+});
+
+//case 6 - todo list,wish list
+let wishListInput = document.querySelector("#wishlistInput");
+let wishListButton = document.querySelector("#wishlistForm Button");
+//<ul></ul>
+let wishListItems = document.querySelector("#wishlistItems");
+
+wishListButton.addEventListener("click",function(event){
+    //prevent form from being submitted
+    event.preventDefault();
+    //read whatever is in wish list input
+    let wishListInputValue = wishListInput.value;
+    console.log(wishListInputValue);
+
+    //update the list if the wishListInputValue 
+    // difference between != Null and " "
+    if(wishListInputValue != " "){
+        console.log(wishListInputValue);
+        let li = document.createElement("li");
+        let button = document.createElement("button");
+        button.textContent = "Delete";
+        li.textContent = wishListInputValue;
+        li.appendChild(button);
+
+        //we append the list to the ul
+        wishListItems.appendChild(li);
+
+        //finally we clear what the user typed in te input field
+        wishListInput.value = "";
+    }
+})
