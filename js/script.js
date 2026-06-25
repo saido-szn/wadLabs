@@ -251,7 +251,7 @@ document.addEventListener("keydown",function(event){
     keyOutputParagraph.textContent = "You pressed: "+ event.key;
 });
 
-//case 6 - todo list,wish list
+//case 6a - todo list,wish list
 let wishListInput = document.querySelector("#wishlistInput");
 let wishListButton = document.querySelector("#wishlistForm Button");
 //<ul></ul>
@@ -272,6 +272,12 @@ wishListButton.addEventListener("click",function(event){
         let button = document.createElement("button");
         button.textContent = "Delete";
         li.textContent = wishListInputValue;
+
+        //we are going to add an event listener to dynamic element
+        button.addEventListener("click", event =>{
+            li.remove();
+        });
+
         li.appendChild(button);
 
         //we append the list to the ul
@@ -280,4 +286,80 @@ wishListButton.addEventListener("click",function(event){
         //finally we clear what the user typed in te input field
         wishListInput.value = "";
     }
-})
+});
+
+//case 6b - removing items from the wish List
+let deleteButtons = document.querySelectorAll("#wishlistItems button");
+console.log(deleteButtons);
+
+//Iterate a.k.a loop through the buttons
+deleteButtons.forEach(button =>{
+    button.addEventListener("click", event => {
+        //console.log("delete button clicked");
+
+        //in CSS how do you get first matching element
+        // how do we get the first list item in unordered list
+        // given that the ul has an id of #wishlistItems
+        //#wishlistItems li
+        //#wishlistItems>li
+        //#wishlistItems li:first
+        //querySelector - returns first matching element
+        //let first_li = document.querySelector("#wishlistItems li");//first one
+        //first_li.remove();
+
+        //@TODO , how do you use parent, parentElement
+        //For one or for many
+        button.closest("li").remove();
+        //or
+        //button.parentElement.remove;
+    });
+});
+
+//case 7 - submit form/ validation
+//show what is filled in the form
+let submitButton = document.querySelector("#feedbackForm button");
+let feedbackForm = document.querySelector("#feedbackForm");
+let feedbackOutput = document.querySelector("#feedbackOutput")//div
+
+
+feedbackForm.addEventListener("submit", event =>{
+    //Prevent from form being submitted normally
+    event.preventDefault();
+    //console.log("Submit Button clicked");
+
+    //get the values filled in the form
+    const name= document.querySelector("#fanName");//name
+    const email= document.querySelector("#fanEmail");//email
+    const message= document.querySelector("#fanMessage")//message, textarea
+
+    feedbackOutput.innerHTML = 
+    "<strong> Fan Feedback submitted </strong> <br>" +
+    "<p>Name: "+ name.value + "</p>"+
+    "<p>Email: "+ email.value+ "</p>"+
+    "<p>Message: "+ message.value + "</p>"
+    ;
+
+    //clear the form fields
+    name.value="";
+    email.value="";
+    message.value="";
+
+    //add success styles to the output div
+    feedbackOutput.classList.add('success-text');
+});
+
+//Forgotten 
+let resetBtn = document.querySelector("#resetBtn");
+resetBtn.addEventListener("click", event =>{
+    //undo the changed text
+    demoText.textContent =
+    "Click the button to modify this text using javascript";
+    demoText.style.color= "black";
+    demoText.style.fontSize= "14px";
+
+    //Undo the highlight of sections
+    //toggle will remove if present or add if absent
+    document.querySelectorAll("section").forEach(function(event){
+        event.classList.remove("section-highlight");
+    });
+});
